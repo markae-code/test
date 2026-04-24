@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artificial Intelligence</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #0f172a;
+            color: #e2e8f0;
+        }
+        header {
+            background: #1e293b;
+            padding: 20px;
+            text-align: center;
+        }
+        nav a {
+            margin: 0 15px;
+            color: #38bdf8;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        section {
+            padding: 40px;
+            max-width: 900px;
+            margin: auto;
+        }
+        h1, h2 {
+            color: #38bdf8;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #1e293b;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Artificial Intelligence</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#types">Types of AI</a>
+        <a href="#uses">Uses</a>
+        <a href="#future">Future</a>
+    </nav>
+</header>
+
+<section id="home">
+    <h2>What is AI?</h2>
+    <p>
+        Artificial Intelligence (AI) is the simulation of human intelligence in machines that are programmed to think, learn, and solve problems. 
+        AI systems can analyse data, recognise patterns, and make decisions with minimal human intervention.
+    </p>
+</section>
+
+<section id="types">
+    <h2>Types of AI</h2>
+    <h3>1. Narrow AI</h3>
+    <p>Designed to perform a specific task, such as voice assistants or recommendation systems.</p>
+
+    <h3>2. General AI</h3>
+    <p>A theoretical form of AI that can perform any intellectual task a human can do.</p>
+
+    <h3>3. Superintelligent AI</h3>
+    <p>An advanced form of AI that surpasses human intelligence.</p>
+</section>
+
+<section id="uses">
+    <h2>Uses of AI</h2>
+    <h3>Healthcare</h3>
+    <p>AI helps doctors diagnose diseases and develop treatments.</p>
+
+    <h3>Education</h3>
+    <p>AI supports personalised learning experiences for students.</p>
+
+    <h3>Transportation</h3>
+    <p>Self-driving cars and traffic management systems rely on AI.</p>
+</section>
+
+<section id="future">
+    <h2>The Future of AI</h2>
+    <p>
+        AI is expected to continue evolving, impacting industries worldwide. While it offers many benefits, it also raises ethical and societal questions that must be addressed.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 AI Website</p>
+</footer>
+
+</body>
+</html>
